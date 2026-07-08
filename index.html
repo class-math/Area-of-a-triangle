@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>防災算数クエスト：2つの方法で面積を解き明かせ！</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <div class="status-bar">
+                MISSION: 三角形の「救護テント」の面積の求め方を2つの方法で発見せよ！
+            </div>
+        </header>
+        <main>
+            <div class="tab-container">
+                <button id="tab-method1" class="tab-btn active">【考え方①】2倍の長方形にして半分にする</button>
+                <button id="tab-method2" class="tab-btn">【考え方②】高さを半分にして平行四辺形にする</button>
+            </div>
+            <div class="stage">
+                <div class="grid-background"></div>
+                
+                <div id="height-guide-container" class="height-guide">
+                    <div class="height-line"></div>
+                    <div class="height-label">高さ</div>
+                </div>
+                <div id="shape-blue-base" class="shape-part blue-part"></div>
+                <div id="shape-green-extra" class="shape-part green-part"></div>
+                <div id="base-guide-container" class="base-guide">
+                    <div id="base-arrow" class="arrow-line"></div>
+                    <div class="base-label">底辺</div>
+                </div>
+            </div>
+            <div class="interactive-area">
+                <div class="control-panel">
+                    <button id="transform-btn" class="game-btn">魔法を使う！</button>
+                    <button id="next-btn" class="game-btn next-btn hidden">次の場所を計算する ➡️</button>
+                </div>
+                <div class="side-panel">
+                    <div id="hint-text" class="hint-box"></div>
+                    <div class="answer-area">
+                        <div class="input-row">
+                            元の三角形の <strong>底辺：</strong> <span id="val-base" class="num">6</span> m ／ 
+                            <strong>高さ：</strong> <span id="val-height" class="num">4</span> m
+                        </div>
+                        <div class="calc-row">
+                            <input type="number" id="input-base" class="calc-input" placeholder="底辺">
+                            <span> × </span>
+                            <input type="number" id="input-height" class="calc-input" placeholder="高さ">
+                            <span> ÷ 2 = </span>
+                            <input type="number" id="user-answer" class="calc-input" placeholder="面積">
+                            <span> ㎡</span>
+                            <button id="check-btn" class="game-btn submit-btn">解答</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="result-message" class="hidden"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
